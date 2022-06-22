@@ -6,6 +6,6 @@ This will save some hassle in the future so you don't have to copy your Personal
 * In bash, go to the directory you want to store the project and type ``git clone https://github.com/lilychieng/website-portfolio.git``.
 ## Install Node.js Package Manager (NPM) 
 * In command prompt type ``winget install -e --id OpenJS.NodeJS``.
-* In bash and in the project directory type ``npm install graphql graphql-request html-react-parser moment react-multi-carousel sass`` to install all the packages for the project.
+* In bash and in the project directory type ``npm install graphql graphql-request html-react-parser moment react-multi-carousel sass`` to install all the packages we need.
 
 
