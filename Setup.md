@@ -8,5 +8,6 @@ Installing GitHub CLI will save some hassle in the future so you don't have to c
 We'll need Node.js Package Manager (NPM) to install all the packages we need.
 * In command prompt type ``winget install -e --id OpenJS.NodeJS``.
 * In bash and in the project directory type ``npm install graphql graphql-request html-react-parser moment react-multi-carousel sass``.
+* You'll also need ``npm install -D tailwindcss``.
 
 
