@@ -1,5 +1,5 @@
 # Windows Project Setup
-## Clone Repo
+## Clone Repository
 Installing GitHub CLI will save some hassle in the future so you don't have to copy your Personal Access Token (PAT) from GitHub each time you want to push to your repo.
 * In command prompt type ``winget upgrade --id GitHub.cli``.
 * In bash type ``winpty gh auth login``.
